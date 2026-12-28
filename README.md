@@ -2,7 +2,7 @@
 
 llama.cpp + Metal, 64 GB memory, no internet needed once the model is downloaded.
 
-**Tóm tắt:** chạy Qwen4-35B-A3B hoàn toàn offline trên MacBook M3 Max. MTP + batch 2048 giảm 22% thời gian với câu hỏi mới; thêm `ngram-mod` thì viết lại code/văn bản nhanh thêm khoảng 2 lần.
+**Summary:** Qwen4-35B-A3B runs fully offline on an M3 Max MacBook. MTP + batch 2048 cut the time for new questions by 22%; adding `ngram-mod` made rewriting code or text about 2x faster again.
 
 ## Results
 
@@ -42,6 +42,10 @@ python3 demo.py --prompt-file prompts/5_rewrite_code.txt --max-tokens 2048 --opt
 | `quality_check.py` | 20-question check |
 | `demo.py` | Baseline against optimized, side by side |
 | `results/*.jsonl` | Raw data. `raw.jsonl` also holds trial, smoke and an invalid CPU run (`cpu1`); the report says which sessions count |
+
+## Why some test inputs are in Vietnamese
+
+The test covers Vietnamese use, so several prompts, the quality questions and the recorded model replies are in Vietnamese. They are kept as measured: translating them would no longer match the results.
 
 ## Caveats
 
