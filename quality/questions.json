@@ -1,0 +1,22 @@
+[
+  {"id": "vi01", "type": "contains", "prompt": "Thủ đô của Việt Nam là thành phố nào? Trả lời thật ngắn gọn.", "answer": ["Hà Nội"]},
+  {"id": "vi02", "type": "contains", "prompt": "Ở áp suất khí quyển tiêu chuẩn, nước tinh khiết sôi ở bao nhiêu độ C? Chỉ trả lời bằng con số.", "answer": ["100"]},
+  {"id": "vi03", "type": "contains", "prompt": "Công thức hóa học của nước là gì? Trả lời thật ngắn gọn.", "answer": ["H2O"]},
+  {"id": "vi04", "type": "contains", "prompt": "Một tuần có bao nhiêu ngày? Trả lời thật ngắn gọn.", "answer": ["7", "bảy"]},
+  {"id": "vi05", "type": "contains", "prompt": "Từ trái nghĩa với từ \"cao\" khi nói về chiều cao là gì? Chỉ trả lời một từ.", "answer": ["thấp"]},
+  {"id": "vi06", "type": "contains", "prompt": "Ai là tác giả của Truyện Kiều? Trả lời thật ngắn gọn.", "answer": ["Nguyễn Du"]},
+  {"id": "vi07", "type": "contains", "prompt": "Hành tinh nào gần Mặt Trời nhất? Trả lời thật ngắn gọn.", "answer": ["sao Thủy", "sao Thuỷ", "Thủy tinh", "Thuỷ tinh", "Mercury"]},
+  {"id": "vi08", "type": "contains", "prompt": "Tết Trung Thu là ngày nào theo âm lịch? Trả lời thật ngắn gọn.", "answer": ["15 tháng 8", "15 tháng Tám", "15/8", "15/08", "rằm tháng 8", "rằm tháng Tám"]},
+  {"id": "vi09", "type": "contains", "prompt": "Trong câu \"Con mèo đang ngủ trên ghế\", con vật nào đang ngủ? Trả lời thật ngắn gọn.", "answer": ["mèo"]},
+  {"id": "vi10", "type": "contains", "prompt": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập của Việt Nam vào năm nào? Chỉ trả lời bằng con số.", "answer": ["1945"]},
+  {"id": "math01", "type": "number", "prompt": "What is 17 * 23? Reply with the number only.", "answer": 391},
+  {"id": "math02", "type": "number", "prompt": "What is 15% of 240? Reply with the number only.", "answer": 36},
+  {"id": "math03", "type": "number", "prompt": "A train travels 180 km in 3 hours at constant speed. What is its speed in km/h? Reply with the number only.", "answer": 60},
+  {"id": "math04", "type": "number", "prompt": "Solve for x: 3x + 7 = 52. Reply with the value of x only.", "answer": 15},
+  {"id": "math05", "type": "number", "prompt": "What is the sum of the integers from 1 to 20? Reply with the number only.", "answer": 210},
+  {"id": "json01", "type": "json", "prompt": "Return only JSON with the keys name (string) and age (integer) for this sentence: \"Minh is 34 years old.\"", "answer": {"name": "Minh", "age": 34}},
+  {"id": "json02", "type": "json", "prompt": "Return only a JSON array of strings listing the fruits, in the order mentioned: \"We bought mangoes, bananas and papayas.\" Copy the words as written.", "answer": ["mangoes", "bananas", "papayas"]},
+  {"id": "json03", "type": "json", "prompt": "Return only JSON with the keys item (string), quantity (integer), unit_price (integer) and total (integer): \"Order: 4 notebooks at 12000 dong each.\" Use the singular word for item.", "answer": {"item": "notebook", "quantity": 4, "unit_price": 12000, "total": 48000}},
+  {"id": "json04", "type": "json", "prompt": "Chỉ trả về JSON với các trường ten (chuỗi) và thanh_pho (chuỗi) cho câu sau: \"Anh Tuấn đang sống ở Đà Nẵng.\" Trường ten không kèm từ xưng hô.", "answer": {"ten": "Tuấn", "thanh_pho": "Đà Nẵng"}},
+  {"id": "json05", "type": "json", "prompt": "Return only JSON with the keys city (string), temperature_c (integer) and raining (boolean): \"In Hue it is 29 degrees Celsius and it is not raining.\"", "answer": {"city": "Hue", "temperature_c": 29, "raining": false}}
+]

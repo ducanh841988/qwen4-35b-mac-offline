@@ -1,0 +1,4 @@
+__pycache__/
+results/*.log
+*.gguf
+.DS_Store

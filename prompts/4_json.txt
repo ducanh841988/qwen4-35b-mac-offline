@@ -1,0 +1,3 @@
+Trích xuất thông tin từ đoạn văn sau thành JSON với các trường: khach_hang, so_dien_thoai, dia_chi, san_pham (danh sách gồm ten, so_luong, don_gia), ngay_giao, tong_tien. Chỉ trả về JSON.
+
+"Chị Nguyễn Thị Lan (số 0900 000 123) đặt 2 bộ ấm trà giá 350.000 đồng một bộ và 5 chiếc khăn trải bàn giá 120.000 đồng một chiếc. Hàng giao đến số 18 ngõ Hoa Sữa, phường Minh Khai vào ngày 14/03/2027. Khách đã đồng ý tổng số tiền là 1.300.000 đồng."

@@ -1,0 +1,16 @@
+{
+ "checked_at": "2026-12-28T08:12:41",
+ "chip": "Apple M3 Max",
+ "cpu_cores": {
+  "performance": 12,
+  "efficiency": 4
+ },
+ "gpu_cores": 40,
+ "npu_cores": 16,
+ "ram_gib": 64.0,
+ "macos": "15.7.9",
+ "free_disk_gib_before_download": 425,
+ "charger_plugged_in": false,
+ "swap": "total = 12288.00M  used = 11439.56M  free = 848.44M  (encrypted)",
+ "llama_cpp": "version: 1.2.0 (build 13368, commit 7b923e60a)"
+}
