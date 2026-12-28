@@ -1,5 +1,14 @@
 # Running Qwen4-35B-A3B offline on a MacBook (M3 Max), and making it faster
 
+## Main result
+
+| Task | Baseline → optimized | Time saved | Speedup |
+|---|---|---|---|
+| **Four test prompts** (median of 5 runs) | **20.83 s → 16.18 s** | **22%** | **1.29x** |
+| Rewriting a code file (single demo run) | 25.73 s → 6.92 s | 73% | 3.7x |
+
+Optimized means MTP (2 draft tokens) + batch 2048, plus `ngram-mod` for the rewrite. `ngram-mod` gave no real gain on new questions.
+
 llama.cpp + Metal, 64 GB memory, no internet needed once the model is downloaded.
 
 **Summary:** Qwen4-35B-A3B runs fully offline on an M3 Max MacBook. MTP + batch 2048 cut the time for new questions by 22%; adding `ngram-mod` made rewriting code or text about 2x faster again.
